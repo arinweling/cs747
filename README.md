@@ -111,5 +111,4 @@ minimax/alpha-beta implementation.
 
 ---
 
-Reports for each assignment are in `PA*/report.pdf`. The `*:Zone.Identifier` files are
-Windows download markers and can be ignored.
+Reports for each assignment are in `PA*/report.pdf`.
