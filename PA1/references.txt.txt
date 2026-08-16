@@ -1,0 +1,2 @@
+1. https://actuarialmodelingtopics.wordpress.com/2016/04/05/the-gamma-distribution-from-the-point-of-view-of-a-poisson-process/
+2. https://arxiv.org/abs/1102.2490
